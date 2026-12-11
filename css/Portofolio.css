@@ -1,0 +1,228 @@
+
+:root {
+  --color-text: #1e293b;
+  --color-text-alt: #475569;
+  --color-text-inverse: #f5f7ff;
+  --color-bg: #f8fafc;
+  --color-bg-alt: #e2e8f0;
+  --color-primary: #6366f1;
+  --color-primary-light: #8b5cf6;
+  --color-border: #cbd5e1;
+  --vert: #16a34a;
+  --nav-bg: rgba(248, 250, 252, 0.85);
+  --modal-bg: #f1f5f9;
+  --gradient-tl: #e0e7ff;
+  --gradient-br: #ccfbf1;
+}
+
+body.dark {
+  --color-text: #f5f7ff;
+  --color-text-alt: #c9d4ff;
+  --color-text-inverse: #0f172a;
+  --color-bg: #0f172a;
+  --color-bg-alt: #1e293b;
+  --color-border: #334155;
+  --vert: #22c55e;
+  --nav-bg: rgba(15, 23, 42, 0.75);
+  --modal-bg: #111827;
+  --gradient-tl: #1e1b4b;
+  --gradient-br: #0f766e;
+}
+
+html,
+body {
+  scroll-behavior: smooth;
+  margin: 0;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 18px;
+  color: var(--color-text);
+  background:
+    radial-gradient(circle at top left, var(--gradient-tl) 0%, transparent 30%),
+    radial-gradient(circle at bottom right, var(--gradient-br) 0%, transparent 30%),
+    var(--color-bg);
+  min-height: 100vh;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+
+h2 {
+  margin-bottom: 32px;
+  text-align: center;
+  font-size: 46px;
+  color: var(--color-text-alt);
+text-decoration: underline;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 80px;
+  padding: 0 30px;
+  font-size: 24px;
+  color: var(--color-text-alt);
+  background: var(--nav-bg);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--color-border);
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.25);
+  z-index: 100;
+  box-sizing: border-box;
+  transition: background 0.3s ease;
+}
+
+nav > section {
+  font-weight: bold;
+  margin: 12px;
+  margin-right: 48px;
+}
+
+nav > p {
+  margin: 24px;
+  margin-left: 32px;
+}
+
+span {
+  color: grey;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 24px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, var(--color-primary), var(--color-primary-light));
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(99, 102, 241, 0.45);
+}
+
+.btn:active {
+  transform: translateY(0);
+  box-shadow: 0 6px 15px #10ca4b4e;
+}
+
+#presentation,
+#experience,
+#contact {
+  margin-right: 60px;
+  margin-left: 60px;
+  scroll-margin-top: 60px;
+  padding: 20px;
+}
+
+.pp {
+  width: 250px;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 20px;
+  border: 2px solid var(--color-border);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.35);
+  transition: transform 0.3s ease;
+}
+
+.pp:hover {
+  transform: scale(1.03);
+}
+
+
+.logo {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  align-items: center;
+}
+
+.logo img {
+  width: 100px;
+  height: 100px;
+}
+
+.logocss {
+  width: 75px !important;
+}
+
+.logoP {
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 12px;
+  border-radius: 12px;
+  background-color: var(--color-bg-alt);
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.logoP img {
+  width: 120px;
+  height: 120px;
+}
+
+.logoP p {
+  text-align: center;
+  margin-top: 6px;
+  font-size: 0.9rem;
+}
+
+.logocssP {
+  width: 90px !important;
+  padding-left: 12px;
+  padding-right: 12px;
+}
+
+
+h1 {
+  text-decoration: underline;
+  text-decoration-color: var(--color-primary);
+  text-decoration-thickness: 3px;
+}
+
+#theme-toggle {
+  background: none;
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  padding: 6px 14px;
+  color: var(--color-text-alt);
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 18px;
+  transition: all 0.2s ease;
+  margin-left: 16px;
+}
+
+#theme-toggle:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary-light);
+}
+
+.logoC {
+  width: 24px;
+  height: 24px;
+}
+
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}

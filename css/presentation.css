@@ -1,0 +1,38 @@
+#presentation {
+  padding-top: 80px;
+}
+
+.presentation-text {
+  max-width: 600px;
+}
+
+.presentation-text span {
+  display: block;
+  margin-bottom: 20px;
+  color: var(--color-text-alt);
+  font-size: 18px;
+}
+
+.presentation-text p {
+  line-height: 1.6;
+  color: var(--color-text);
+  opacity: 0.9;
+}
+
+
+.presentation-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+.presentation-text h1 {
+  font-size: 52px;
+  margin-bottom: 10px;
+  background: linear-gradient(135deg, var(--color-primary), var(--color-primary-light));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
