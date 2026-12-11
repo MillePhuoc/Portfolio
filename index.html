@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=0.8">
     <link rel="stylesheet" href="Portofolio.css?v=2">
+    <script src="script.js" defer></script>
     <title>Minh Phuoc DAO</title>
 </head>
 
@@ -22,7 +23,7 @@
     <section id="presentation">
         <div class="presentation-container">
 
-            <img src="pp.png" class="pp" alt="ma tête">
+            <img src="img/pp.png" class="pp" alt="ma tête">
 
             <div class="presentation-text">
                 <h1>Minh Phuoc DAO</h1>
@@ -50,8 +51,8 @@
                     <h3>Chat Bot</h3>
                     <p>Réalisation d'un agent conversationnel</p>
                     <div class="logo">
-                        <img src="Java_Logo.svg" alt="">
-                        <img src="Github_Logo.png" alt="">
+                        <img src="img/Java_Logo.svg" alt="">
+                        <img src="img/Github_Logo.png" alt="">
                     </div>
                 </div>
                 <div class=" modal">
@@ -98,11 +99,11 @@
 
                         <div class="logoP">
                             <div class="item">
-                                <img src="Java_Logo.svg" alt="">
+                                <img src="img/Java_Logo.svg" alt="">
                                 <p>Version 21</p>
                             </div>
                             <div class="item">
-                                <img src="Github_Logo.png" alt="">
+                                <img src="img/Github_Logo.png" alt="">
                                 <p>Git Hub</p>
                             </div>
                         </div>
@@ -114,8 +115,8 @@
                     <h3>Faerun</h3>
                     <p>Réalisation d'un jeu tour par tour</p>
                     <div class="logo">
-                        <img src="Java_Logo.svg" alt="">
-                        <img src="Github_Logo.png" alt="">
+                        <img src="img/Java_Logo.svg" alt="">
+                        <img src="img/Github_Logo.png" alt="">
                     </div>
                 </div>
                 <div class=" modal">
@@ -144,11 +145,11 @@
 
                         <div class="logoP">
                             <div class="item">
-                                <img src="Java_Logo.svg" alt="">
+                                <img src="img/Java_Logo.svg" alt="">
                                 <p>Version 21</p>
                             </div>
                             <div class="item">
-                                <img src="Github_Logo.png" alt="">
+                                <img src="img/Github_Logo.png" alt="">
                                 <p>Git Hub</p>
                             </div>
                         </div>
@@ -161,8 +162,8 @@
                     <h3>Open Food Facts</h3>
                     <p>Exploitation d'une grande base de données et en faire une analyse</p>
                     <div class="logo">
-                        <img src="Sql_Logo.png" alt="">
-                        <img src="RStudio_Logo.png" alt="">
+                        <img src="img/Sql_Logo.png" alt="">
+                        <img src="img/RStudio_Logo.png" alt="">
                     </div>
                 </div>
                 <div class=" modal">
@@ -213,11 +214,11 @@
 
                         <div class="logoP">
                             <div class="item">
-                                <img src="Sql_Logo.png" alt="">
+                                <img src="img/Sql_Logo.png" alt="">
                                 <p>Postgresql</p>
                             </div>
                             <div class="item">
-                                <img src="RStudio_Logo.png" alt="">
+                                <img src="img/RStudio_Logo.png" alt="">
                                 <p>R Studio</p>
                             </div>
                         </div>
@@ -230,9 +231,9 @@
                     <h3>CGI</h3>
                     <p>Réalisation d'un site web pour une entreprise</p>
                     <div class="logo">
-                        <img src="Html_Logo.png" alt="">
-                        <img class="logocss" src="Css_Logo.png" alt="">
-                        <img src="Github_Logo.png" alt="">
+                        <img src="img/Html_Logo.png" alt="">
+                        <img class="logocss" src="img/Css_Logo.png" alt="">
+                        <img src="img/Github_Logo.png" alt="">
                     </div>
                 </div>
                 <div class=" modal">
@@ -276,15 +277,15 @@
                         <div class="logoP">
 
                             <div class="item">
-                                <img src="Html_Logo.png" alt="">
+                                <img src="img/Html_Logo.png" alt="">
                                 <p>HTML5</p>
                             </div>
                             <div class="item">
-                                <img class="logocssP" src="Css_Logo.png" alt="">
+                                <img class="logocssP" src="img/Css_Logo.png" alt="">
                                 <p>CSS3</p>
                             </div>
                             <div class="item">
-                                <img src="Github_Logo.png" alt="">
+                                <img src="img/Github_Logo.png" alt="">
                                 <p>Git Hub</p>
                             </div>
 
@@ -292,40 +293,6 @@
                     </div>
                 </div>
             </section>
-
-            <script>
-                document.addEventListener("DOMContentLoaded", function () {
-
-                    const cards = document.querySelectorAll(".card");
-                    cards.forEach(card => {
-                        const modal = card.closest('.projet').querySelector('.modal');
-                        const close = modal.querySelector(".close");
-
-                        card.onclick = function (e) {
-                            e.stopPropagation();
-                            modal.style.display = "block";
-                        }
-
-                        close.onclick = function () {
-                            modal.style.display = "none";
-                        }
-
-                        window.addEventListener("click", function (event) {
-                            if (event.target === modal) {
-                                modal.style.display = "none";
-                            }
-                        });
-                    });
-
-
-                    const toggle = document.getElementById('theme-toggle');
-
-                    toggle.addEventListener('click', () => {
-                        document.body.classList.toggle('dark');
-                        toggle.textContent = document.body.classList.contains('dark') ? '☀️' : '🌙';
-                    });
-                });
-            </script>
         </section>
     </section>
 
@@ -377,13 +344,14 @@
             <h3>Mes contacts</h3>
             <ul>
                 <li><a href="https://www.linkedin.com/in/mille-phuoc-undefined-06845435b/" rel="">
-                        <img class="logoC" src="LinkedIn_Logo.svg" alt="logo linkedin">
+                        <img class="logoC" src="img/LinkedIn_Logo.svg" alt="logo linkedin">
                         LinkedIn
                     </a></li>
                 <li><a href="https://github.com/MillePhuoc/" rel="">
-                        <img class="logoC" src="Github_Logo.png" alt="logo github">
+                        <img class="logoC" src="img/Github_Logo.png" alt="logo github">
                         Git Hub
-                    </a></li>
+                    </a>
+                </li>
             </ul>
         </div>
     </footer>
