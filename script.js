@@ -27,4 +27,12 @@ document.addEventListener("DOMContentLoaded", function () {
         document.body.classList.toggle('dark');
         toggle.textContent = document.body.classList.contains('dark') ? '☀️' : '🌙';
     });
+
+    const elements = document.querySelectorAll(".reveal");
+
+    elements.forEach((element, index) => {
+        setTimeout(() => {
+            element.classList.add("visible");
+        }, index * 150);
+    });
 });
